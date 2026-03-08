@@ -1,0 +1,81 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "InputLock-arm64-apple-macosx26.0-debug.exe": ["<InputLock-arm64-apple-macosx26.0-debug.exe>"]
+  "InputLock-arm64-apple-macosx26.0-debug.module": ["<InputLock-arm64-apple-macosx26.0-debug.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<InputLock-arm64-apple-macosx26.0-debug.exe>","<InputLock-arm64-apple-macosx26.0-debug.module>"]
+  "test": ["<InputLock-arm64-apple-macosx26.0-debug.exe>","<InputLock-arm64-apple-macosx26.0-debug.module>"]
+default: "main"
+nodes:
+  "/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock":
+    is-mutated: true
+commands:
+  "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock-entitlement.plist"]
+    description: "Write auxiliary file /Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock-entitlement.plist"
+
+  "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/AppDelegate.swift","/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/InputSourceManager.swift","/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/LockController.swift","/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/StatusBarController.swift","/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/main.swift"]
+    outputs: ["/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/sources"]
+    description: "Write auxiliary file /Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/sources"
+
+  "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/AppDelegate.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/InputSourceManager.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/LockController.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/StatusBarController.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/main.swift.o"]
+    outputs: ["/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.product/Objects.LinkFileList"
+
+  "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"]
+    outputs: ["/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+
+  "<InputLock-arm64-apple-macosx26.0-debug.exe>":
+    tool: phony
+    inputs: ["<InputLock-arm64-apple-macosx26.0-debug.exe-CodeSigning>"]
+    outputs: ["<InputLock-arm64-apple-macosx26.0-debug.exe>"]
+
+  "<InputLock-arm64-apple-macosx26.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/AppDelegate.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/InputSourceManager.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/LockController.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/StatusBarController.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/main.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/Modules/InputLock.swiftmodule"]
+    outputs: ["<InputLock-arm64-apple-macosx26.0-debug.module>"]
+
+  "C.InputLock-arm64-apple-macosx26.0-debug.exe":
+    tool: shell
+    inputs: ["/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/AppDelegate.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/InputSourceManager.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/LockController.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/StatusBarController.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/main.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.product/Objects.LinkFileList"]
+    outputs: ["/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/InputLock"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-L","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug","-o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock","-module-name","InputLock","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_InputLock_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx13.0","-framework","Carbon","-framework","AppKit","-Xlinker","-add_ast_path","-Xlinker","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/Modules/InputLock.swiftmodule","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g"]
+
+  "C.InputLock-arm64-apple-macosx26.0-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock-entitlement.plist"]
+    outputs: ["<InputLock-arm64-apple-macosx26.0-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/arm64-apple-macosx/debug/InputLock"
+    args: ["codesign","--force","--sign","-","--entitlements","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock-entitlement.plist","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock"]
+
+  "C.InputLock-arm64-apple-macosx26.0-debug.module":
+    tool: shell
+    inputs: ["/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/AppDelegate.swift","/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/InputSourceManager.swift","/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/LockController.swift","/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/StatusBarController.swift","/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/main.swift","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/sources"]
+    outputs: ["/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/AppDelegate.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/InputSourceManager.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/LockController.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/StatusBarController.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/main.swift.o","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/Modules/InputLock.swiftmodule"]
+    description: "Compiling Swift Module 'InputLock' (5 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","InputLock","-emit-dependencies","-emit-module","-emit-module-path","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/Modules/InputLock.swiftmodule","-output-file-map","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/output-file-map.json","-incremental","-c","@/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/InputLock.build/sources","-I","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx13.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j14","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","InputLock_main","-swift-version","5","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","inputlock"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/","/Users/otis/Desktop/输入法锁定/InputLock/Package.swift","/Users/otis/Desktop/输入法锁定/InputLock/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

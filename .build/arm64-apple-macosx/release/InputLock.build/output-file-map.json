@@ -1,0 +1,37 @@
+{
+  "": {
+    "dependencies": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/InputLock.d",
+    "object": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/InputLock.o",
+    "swift-dependencies": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/master.swiftdeps"
+  },
+  "/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/AppDelegate.swift": {
+    "object": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/AppDelegate.dia"
+  },
+  "/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/InputSourceManager.swift": {
+    "object": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/InputSourceManager.swift.o",
+    "swiftmodule": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/InputSourceManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/InputSourceManager.swiftdeps",
+    "diagnostics": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/InputSourceManager.dia"
+  },
+  "/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/LockController.swift": {
+    "object": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/LockController.swift.o",
+    "swiftmodule": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/LockController~partial.swiftmodule",
+    "swift-dependencies": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/LockController.swiftdeps",
+    "diagnostics": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/LockController.dia"
+  },
+  "/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/StatusBarController.swift": {
+    "object": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/StatusBarController.swift.o",
+    "swiftmodule": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/StatusBarController~partial.swiftmodule",
+    "swift-dependencies": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/StatusBarController.swiftdeps",
+    "diagnostics": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/StatusBarController.dia"
+  },
+  "/Users/otis/Desktop/输入法锁定/InputLock/Sources/InputLock/main.swift": {
+    "object": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/main.swift.o",
+    "swiftmodule": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/main.swiftdeps",
+    "diagnostics": "/Users/otis/Desktop/输入法锁定/InputLock/.build/arm64-apple-macosx/release/InputLock.build/main.dia"
+  }
+}
